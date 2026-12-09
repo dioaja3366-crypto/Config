@@ -1,0 +1,17 @@
+{
+  "base_url": "http://nodepterodactyl.tirzzhost.my.id:2930",
+  "firebase": {
+    "apiKey": "AIzaSyDVzoOCMwJ5DN2uAzYMIk4JmzYbnz6Yos0",
+    "appId": "1:544639556562:web:fd4592d4e7ac6f8488460b",
+    "messagingSenderId": "544639556562",
+    "projectId": "shadow-night-767ca",
+    "storageBucket": "shadow-night-767ca.firebasestorage.app"
+  },
+  "update": {
+    "enabled": true,
+    "version": "1.0.0",
+    "apk_url": "https://t.me/+w6SjAtv6fFViNGM1",
+    "force": false,
+    "changelog": "Update aplikasi terbaru."
+  }
+}
